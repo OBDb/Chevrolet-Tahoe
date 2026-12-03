@@ -3,3 +3,21 @@ test_cases:
 - expected_values:
     TAHOE_VSS: 0
   response: 7E80462000D00
+- expected_values:
+    TAHOE_VSS: 15
+  response: 7E80462000D0F
+- expected_values:
+    TAHOE_VSS: 32
+  response: 7E80462000D20
+- expected_values:
+    TAHOE_VSS: 34
+  response: 7E80462000D22
+- expected_values:
+    TAHOE_VSS: 38
+  response: 7E80462000D26
+- expected_values:
+    TAHOE_VSS: 39
+  response: 7E80462000D27
+- expected_values:
+    TAHOE_VSS: 67
+  response: 7E80462000D43

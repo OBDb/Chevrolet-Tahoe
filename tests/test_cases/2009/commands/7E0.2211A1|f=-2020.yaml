@@ -1,0 +1,14 @@
+command_id: 7E0.2211A1|f=-2020
+test_cases:
+- expected_values:
+    TAHOE_RUNTM: 2276
+  response: '7E8 05 62 11 A1 08 E4 '
+- expected_values:
+    TAHOE_RUNTM: 0
+  response: 7E8056211A10000
+- expected_values:
+    TAHOE_RUNTM: 765
+  response: 7E8056211A102FD
+- expected_values:
+    TAHOE_RUNTM: 10243
+  response: 7E8056211A12803
