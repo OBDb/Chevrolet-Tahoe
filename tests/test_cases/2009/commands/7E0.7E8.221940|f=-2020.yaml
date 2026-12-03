@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221940|f=-2020
+test_cases:
+- expected_values:
+    TAHOE_ATF_T_VAR_1: 0
+  response: "7E8 04 62 19 40 28 \n7EA 04 62 19 40 6F "

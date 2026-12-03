@@ -4,5 +4,5 @@ test_cases:
     TAHOE_VSS: 0
   response: 7E80462000D00
 - expected_values:
-    TAHOE_VSS: 97
-  response: 7E80462000D61
+    TAHOE_VSS: 104
+  response: 7E80462000D68

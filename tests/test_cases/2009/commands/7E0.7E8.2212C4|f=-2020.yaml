@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2212C4|f=-2020
+test_cases:
+- expected_values:
+    TAHOE_INJECTOR_DUTY_CYCLE_BANK_2: 2.61
+  response: 7E8056212C400AE
+- expected_values:
+    TAHOE_INJECTOR_DUTY_CYCLE_BANK_2: 2.67
+  response: 7E8056212C400B2
+- expected_values:
+    TAHOE_INJECTOR_DUTY_CYCLE_BANK_2: 3.015
+  response: 7E8056212C400C9

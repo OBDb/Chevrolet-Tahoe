@@ -1,0 +1,19 @@
+command_id: 7E0.7E8.22000D|f=-2020
+test_cases:
+- expected_values:
+    TAHOE_VSS: 75
+  response: |-
+    22000D1
+    7E80462000D4B
+- expected_values:
+    TAHOE_VSS: 76
+  response: '7E8 04 62 00 0D 4C '
+- expected_values:
+    TAHOE_VSS: 86
+  response: '7E8 04 62 00 0D 56 '
+- expected_values:
+    TAHOE_VSS: 0
+  response: 7E80462000D00
+- expected_values:
+    TAHOE_VSS: 138
+  response: 7E80462000D8A

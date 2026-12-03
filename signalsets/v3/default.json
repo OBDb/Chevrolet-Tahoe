@@ -5,11 +5,11 @@
     { "hdr": "DA28", "type": "abs" }
   ],
   "commands": [
-{ "hdr": "7E0", "cmd": {"22": "11A1"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2010, "years": [2012, 2015], "from": 2020 },
+{ "hdr": "7E0", "cmd": {"22": "11A1"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2008, "years": [2010, 2012, 2015] },
   "signals": [
     {"id": "TAHOE_RUNTM", "path": "Clocks", "fmt": { "len": 16, "max": 65535, "unit": "seconds" }, "name": "Time since engine start"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "000D"}, "freq": 0.25, "filter": { "to": 2020 }, "dbgfilter": { "to": 2010, "years": [2012, 2015], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "000D"}, "freq": 0.25, "filter": { "to": 2020 }, "dbgfilter": { "to": 2007, "years": [2010, 2012, 2015] },
   "signals": [
     {"id": "TAHOE_VSS", "path": "Movement", "fmt": { "len": 8, "max": 255, "nullmax": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
@@ -53,7 +53,7 @@
   "signals": [
     {"id": "TAHOE_EGR_V", "path": "Engine", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Exhaust gas recirculation voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1154"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2013, "years": [2015, 2017], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1154"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2017], "from": 2020 },
   "signals": [
     {"id": "TAHOE_EOT_CALC", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Calculated engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
@@ -121,15 +121,15 @@
   "signals": [
     {"id": "TAHOE_REMAINING_OIL_LIFE", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "percent" }, "name": "Remaining oil life"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11A6"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2013, "years": [2015, 2017], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11A6"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2017], "from": 2020 },
   "signals": [
     {"id": "TAHOE_KNOCK_RETARD", "path": "Engine", "fmt": { "len": 8, "max": 56.1, "mul": 22, "div": 100, "unit": "degrees" }, "name": "Knock retard"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11EA"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2013, "years": [2015, 2017], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11EA"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2017], "from": 2020 },
   "signals": [
     {"id": "TAHOE_MISFIRES_C5_CUR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Misfires, current, cylinder 5"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11EB"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2013, "years": [2015, 2017], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11EB"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2017], "from": 2020 },
   "signals": [
     {"id": "TAHOE_MISFIRES_C6_CUR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Misfires, current, cylinder 6"}
   ]},
@@ -157,7 +157,7 @@
   "signals": [
     {"id": "TAHOE_MIS_HISTORY_8", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire history, cylinder 8"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1200"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2013, "years": [2015, 2017], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1200"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2017], "from": 2020 },
   "signals": [
     {"id": "TAHOE_TOTAL_MISFIRE", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Total misfire"}
   ]},
@@ -177,19 +177,19 @@
   "signals": [
     {"id": "TAHOE_MIS_HISTORY_4", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire history, cylinder 4"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1205"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2013, "years": [2015, 2017], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1205"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2017], "from": 2020 },
   "signals": [
     {"id": "TAHOE_MISFIRES_C2_CUR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Misfires, current, cylinder 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1206"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2013, "years": [2015, 2017], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1206"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2017], "from": 2020 },
   "signals": [
     {"id": "TAHOE_MISFIRES_C1_CUR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Misfires, current, cylinder 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1207"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2013, "years": [2015, 2017], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1207"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2017], "from": 2020 },
   "signals": [
     {"id": "TAHOE_MISFIRES_C3_CUR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Misfires, current, cylinder 3"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1208"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2013, "years": [2015, 2017], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1208"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2017], "from": 2020 },
   "signals": [
     {"id": "TAHOE_MISFIRES_C4_CUR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Misfires, current, cylinder 4"}
   ]},
@@ -205,19 +205,19 @@
   "signals": [
     {"id": "TAHOE_INJ_WIDTH_CYL_8", "path": "Engine", "fmt": { "len": 16, "max": 1000, "div": 65.535, "unit": "milliseconds" }, "name": "Injector pulse width, cylinder 8"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "12C3"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2013, "years": [2015, 2017], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "12C3"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2017], "from": 2020 },
   "signals": [
     {"id": "TAHOE_INJECTOR_DUTY_CYCLE_BANK_1", "path": "Engine", "fmt": { "len": 16, "max": 983.025, "mul": 150, "div": 10000, "unit": "milliseconds" }, "name": "Injector duty cycle bank 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "12C4"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2013, "years": [2015, 2017], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "12C4"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2017], "from": 2020 },
   "signals": [
     {"id": "TAHOE_INJECTOR_DUTY_CYCLE_BANK_2", "path": "Engine", "fmt": { "len": 16, "max": 983.025, "mul": 150, "div": 10000, "unit": "milliseconds" }, "name": "Injector duty cycle bank 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "12D9"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2013, "years": [2015, 2017], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "12D9"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2017], "from": 2020 },
   "signals": [
     {"id": "TAHOE_TOTAL_KNOCK_RETARD", "path": "Engine", "fmt": { "len": 8, "max": 114.75, "mul": 45, "div": 100, "unit": "degrees" }, "name": "Total knock retard"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "13AF"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2013, "years": [2015, 2017], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "13AF"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2017], "from": 2020 },
   "signals": [
     {"id": "TAHOE_COOLING_FAN_MOTOR_CMD", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Cooling fan motor command"}
   ]},
@@ -269,7 +269,7 @@
   "signals": [
     {"id": "TAHOE_BALANCE_RATE_CYL_8", "path": "Engine", "fmt": { "len": 16, "max": 511, "min": -512, "div": 64, "add": -512, "unit": "scalar" }, "name": "Balance rate, cylinder 8"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1940"}, "freq": 5, "filter": { "to": 2020 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1940"}, "freq": 5, "filter": { "to": 2020 }, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015], "from": 2017 },
   "signals": [
     {"id": "TAHOE_ATF_T_VAR_1", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature, variant 1"}
   ]},
@@ -385,7 +385,7 @@
   "signals": [
     {"id": "TAHOE_FUEL_TANK_P", "path": "Fuel", "fmt": { "len": 16, "max": 1.96, "div": 33333.3333333333, "unit": "psi" }, "name": "Fuel tank pressure"}
   ]},
-{ "hdr": "7E2", "rax": "7EA", "cmd": {"22": "1940"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2013, "years": [2015, 2017], "from": 2020 },
+{ "hdr": "7E2", "rax": "7EA", "cmd": {"22": "1940"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2017], "from": 2020 },
   "signals": [
     {"id": "TAHOE_ATF_T", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
@@ -485,7 +485,7 @@
   "signals": [
     {"id": "TAHOE_EOT_DA11_2_2", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
-{ "hdr": "DA11", "rax": "2AF111", "pri": "14", "fcm1": true, "cmd": {"22": "0078"}, "freq": 1, "filter": { "from": 2021 }, "dbgfilter": { "to": 2023, "from": 2026 },
+{ "hdr": "DA11", "rax": "2AF111", "pri": "14", "fcm1": true, "dbg": true, "cmd": {"22": "0078"}, "freq": 1, "filter": { "from": 2021 },
   "signals": [
     {"id": "TAHOE_DPF_EGT_4", "path": "Engine", "fmt": {"bix": 56, "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "nullmin": -40, "unit": "celsius" }, "name": "Diesel particulate filter, exhaust gas temperature 4"}
   ]},
@@ -549,11 +549,11 @@
   "signals": [
     {"id": "TAHOE_DPF_DIST_SINCE_LAST_REGEN", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Diesel particulate filter, distance since last regeneration"}
   ]},
-{ "hdr": "DA11", "rax": "2AF111", "pri": "14", "fcm1": true, "cmd": {"22": "303A"}, "freq": 1, "filter": { "from": 2021 }, "dbgfilter": { "to": 2023, "from": 2026 },
+{ "hdr": "DA11", "rax": "2AF111", "pri": "14", "fcm1": true, "dbg": true, "cmd": {"22": "303A"}, "freq": 1, "filter": { "from": 2021 },
   "signals": [
     {"id": "TAHOE_DPF_EGT_1", "path": "Engine", "fmt": { "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "nullmin": -40, "unit": "celsius" }, "name": "Diesel particulate filter, exhaust gas temperature 1"}
   ]},
-{ "hdr": "DA11", "rax": "2AF111", "pri": "14", "fcm1": true, "cmd": {"22": "303B"}, "freq": 1, "filter": { "from": 2021 }, "dbgfilter": { "to": 2023, "from": 2026 },
+{ "hdr": "DA11", "rax": "2AF111", "pri": "14", "fcm1": true, "dbg": true, "cmd": {"22": "303B"}, "freq": 1, "filter": { "from": 2021 },
   "signals": [
     {"id": "TAHOE_DPF_EGT_2", "path": "Engine", "fmt": { "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "nullmin": -40, "unit": "celsius" }, "name": "Diesel particulate filter, exhaust gas temperature 2"}
   ]},
@@ -569,7 +569,7 @@
   "signals": [
     {"id": "TAHOE_DPF_PRES", "path": "Engine", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "mul": 100, "div": 10000, "sign": true, "unit": "kilopascal" }, "name": "Diesel particulate filter, pressure"}
   ]},
-{ "hdr": "DA11", "rax": "2AF111", "pri": "14", "fcm1": true, "cmd": {"22": "34D9"}, "freq": 1, "filter": { "from": 2021 }, "dbgfilter": { "to": 2023, "from": 2026 },
+{ "hdr": "DA11", "rax": "2AF111", "pri": "14", "fcm1": true, "cmd": {"22": "34D9"}, "freq": 1, "filter": { "from": 2021 }, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "TAHOE_DPF_CORRECTED_PRES", "path": "Engine", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "mul": 100, "div": 10000, "sign": true, "nullmax": 327.67, "unit": "kilopascal" }, "name": "Diesel particulate filter, corrected pressure"}
   ]},
@@ -577,7 +577,7 @@
   "signals": [
     {"id": "TAHOE_EOP_DES", "path": "Engine", "fmt": { "len": 8, "max": 1020, "mul": 4, "unit": "kilopascal" }, "name": "Engine oil pressure, desired"}
   ]},
-{ "hdr": "DA18", "pri": "14", "fcm1": true, "cmd": {"22": "1940"}, "freq": 1, "filter": { "from": 2021 }, "dbgfilter": { "to": 2021, "years": [2023, 2024], "from": 2026 },
+{ "hdr": "DA18", "pri": "14", "fcm1": true, "cmd": {"22": "1940"}, "freq": 1, "filter": { "from": 2021 }, "dbgfilter": { "years": [2023, 2024], "from": 2026 },
   "signals": [
     {"id": "TAHOE_TFT", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
