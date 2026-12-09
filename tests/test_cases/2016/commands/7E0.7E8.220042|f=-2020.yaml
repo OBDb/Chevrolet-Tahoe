@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     TAHOE_M_CTRL_MODULE_V: 14.542
   response: 7E80562004238CE
+- expected_values:
+    TAHOE_M_CTRL_MODULE_V: 15.214
+  response: 7E8056200423B6E
