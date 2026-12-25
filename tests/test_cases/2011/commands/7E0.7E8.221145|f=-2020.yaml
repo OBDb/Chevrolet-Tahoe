@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221145|f=-2020
+test_cases:
+- expected_values:
+    TAHOE_HEATED_OXYGEN_SENS: 20
+  response: '7E80462114514'
+- expected_values:
+    TAHOE_HEATED_OXYGEN_SENS: 192
+  response: 7E804621145C0

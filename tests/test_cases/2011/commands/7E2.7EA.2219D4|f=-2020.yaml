@@ -1,0 +1,23 @@
+command_id: 7E2.7EA.2219D4|f=-2020
+test_cases:
+- expected_values:
+    TAHOE_CLU_SLIP_C3_RING: 1113.75
+  response: 7EA056219D41167
+- expected_values:
+    TAHOE_CLU_SLIP_C3_RING: 1115
+  response: 7EA056219D4116C
+- expected_values:
+    TAHOE_CLU_SLIP_C3_RING: 1124.5
+  response: 7EA056219D41192
+- expected_values:
+    TAHOE_CLU_SLIP_C3_RING: 1151.75
+  response: 7EA056219D411FF
+- expected_values:
+    TAHOE_CLU_SLIP_C3_RING: 1159.75
+  response: 7EA056219D4121F
+- expected_values:
+    TAHOE_CLU_SLIP_C3_RING: 1161
+  response: 7EA056219D41224
+- expected_values:
+    TAHOE_CLU_SLIP_C3_RING: 1164.25
+  response: 7EA056219D41231

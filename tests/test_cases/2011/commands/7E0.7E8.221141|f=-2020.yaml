@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221141|f=-2020
+test_cases:
+- expected_values:
+    TAHOE_IGN_1_V: 14.7
+  response: '7E80462114193'
+- expected_values:
+    TAHOE_IGN_1_V: 14.8
+  response: '7E80462114194'
+- expected_values:
+    TAHOE_IGN_1_V: 14.9
+  response: '7E80462114195'
+- expected_values:
+    TAHOE_IGN_1_V: 15
+  response: '7E80462114196'

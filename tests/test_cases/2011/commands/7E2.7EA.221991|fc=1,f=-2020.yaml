@@ -1,0 +1,23 @@
+command_id: 7E2.7EA.221991|fc=1,f=-2020
+test_cases:
+- expected_values:
+    TAHOE_TC_SLIP_VSS: 27.375
+  response: 7EA0562199100DB
+- expected_values:
+    TAHOE_TC_SLIP_VSS: 29.625
+  response: 7EA0562199100ED
+- expected_values:
+    TAHOE_TC_SLIP_VSS: 31.625
+  response: 7EA0562199100FD
+- expected_values:
+    TAHOE_TC_SLIP_VSS: 32.25
+  response: 7EA056219910102
+- expected_values:
+    TAHOE_TC_SLIP_VSS: 33.625
+  response: 7EA05621991010D
+- expected_values:
+    TAHOE_TC_SLIP_VSS: 33.75
+  response: 7EA05621991010E
+- expected_values:
+    TAHOE_TC_SLIP_VSS: 35
+  response: 7EA056219910118

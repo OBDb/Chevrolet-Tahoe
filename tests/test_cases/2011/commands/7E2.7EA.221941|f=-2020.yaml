@@ -1,0 +1,26 @@
+command_id: 7E2.7EA.221941|f=-2020
+test_cases:
+- expected_values:
+    TAHOE_TRANS_ISS: 1116
+  response: 7EA056219411170
+- expected_values:
+    TAHOE_TRANS_ISS: 1119.5
+  response: 7EA05621941117E
+- expected_values:
+    TAHOE_TRANS_ISS: 1141.5
+  response: 7EA0562194111D6
+- expected_values:
+    TAHOE_TRANS_ISS: 1156.25
+  response: 7EA056219411211
+- expected_values:
+    TAHOE_TRANS_ISS: 1157
+  response: 7EA056219411214
+- expected_values:
+    TAHOE_TRANS_ISS: 1158.5
+  response: 7EA05621941121A
+- expected_values:
+    TAHOE_TRANS_ISS: 1163.5
+  response: 7EA05621941122E
+- expected_values:
+    TAHOE_TRANS_ISS: 1185.25
+  response: 7EA056219411285
