@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221470|fc=1,f=-2020
+test_cases:
+- expected_values:
+    TAHOE_EOP_DA11: 220
+  response: '7E80462147037'
+- expected_values:
+    TAHOE_EOP_DA11: 224
+  response: '7E80462147038'
+- expected_values:
+    TAHOE_EOP_DA11: 228
+  response: '7E80462147039'
+- expected_values:
+    TAHOE_EOP_DA11: 232
+  response: 7E8046214703A
+- expected_values:
+    TAHOE_EOP_DA11: 236
+  response: 7E8046214703B

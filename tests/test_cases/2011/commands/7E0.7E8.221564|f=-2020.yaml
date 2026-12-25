@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221564|f=-2020
+test_cases:
+- expected_values:
+    TAHOE_AC_HIGH_SIDE_P: 60.6
+  response: 7E8046215641E
+- expected_values:
+    TAHOE_AC_HIGH_SIDE_P: 197.96
+  response: '7E80462156462'

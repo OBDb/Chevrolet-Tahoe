@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2212C3|f=-2020
+test_cases:
+- expected_values:
+    TAHOE_INJECTOR_DUTY_CYCLE_BANK_1: 1.98
+  response: 7E8056212C30084
+- expected_values:
+    TAHOE_INJECTOR_DUTY_CYCLE_BANK_1: 2.01
+  response: 7E8056212C30086
+- expected_values:
+    TAHOE_INJECTOR_DUTY_CYCLE_BANK_1: 2.025
+  response: 7E8056212C30087
+- expected_values:
+    TAHOE_INJECTOR_DUTY_CYCLE_BANK_1: 2.07
+  response: 7E8056212C3008A
+- expected_values:
+    TAHOE_INJECTOR_DUTY_CYCLE_BANK_1: 2.28
+  response: 7E8056212C30098
+- expected_values:
+    TAHOE_INJECTOR_DUTY_CYCLE_BANK_1: 2.295
+  response: 7E8056212C30099
+- expected_values:
+    TAHOE_INJECTOR_DUTY_CYCLE_BANK_1: 2.385
+  response: 7E8056212C3009F
+- expected_values:
+    TAHOE_INJECTOR_DUTY_CYCLE_BANK_1: 2.43
+  response: 7E8056212C300A2
+- expected_values:
+    TAHOE_INJECTOR_DUTY_CYCLE_BANK_1: 2.595
+  response: 7E8056212C300AD

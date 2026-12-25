@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.220042|f=-2020
+test_cases:
+- expected_values:
+    TAHOE_M_CTRL_MODULE_V: 14.841
+  response: 7E80562004239F9
+- expected_values:
+    TAHOE_M_CTRL_MODULE_V: 14.866
+  response: 7E8056200423A12
+- expected_values:
+    TAHOE_M_CTRL_MODULE_V: 14.891
+  response: 7E8056200423A2B
+- expected_values:
+    TAHOE_M_CTRL_MODULE_V: 14.941
+  response: 7E8056200423A5D
+- expected_values:
+    TAHOE_M_CTRL_MODULE_V: 14.965
+  response: 7E8056200423A75
+- expected_values:
+    TAHOE_M_CTRL_MODULE_V: 14.991
+  response: 7E8056200423A8F
+- expected_values:
+    TAHOE_M_CTRL_MODULE_V: 15.015
+  response: 7E8056200423AA7
+- expected_values:
+    TAHOE_M_CTRL_MODULE_V: 15.065
+  response: 7E8056200423AD9
