@@ -1,0 +1,5 @@
+command_id: 7E0.0152
+test_cases:
+- expected_values:
+    ALCH_PCT: 3.52941
+  response: '7E803415209'

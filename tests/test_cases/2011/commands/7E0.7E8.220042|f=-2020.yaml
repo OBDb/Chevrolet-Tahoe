@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.220042|f=-2020
 test_cases:
 - expected_values:
+    TAHOE_M_CTRL_MODULE_V: 14.293
+  response: 7E80562004237D5
+- expected_values:
     TAHOE_M_CTRL_MODULE_V: 14.841
   response: 7E80562004239F9
 - expected_values:

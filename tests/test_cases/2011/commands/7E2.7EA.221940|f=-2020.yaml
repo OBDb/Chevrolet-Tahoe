@@ -1,6 +1,9 @@
 command_id: 7E2.7EA.221940|f=-2020
 test_cases:
 - expected_values:
+    TAHOE_ATF_T: 19
+  response: 7EA046219403B
+- expected_values:
     TAHOE_ATF_T: 20
   response: 7EA046219403C
 - expected_values:
@@ -15,3 +18,12 @@ test_cases:
 - expected_values:
     TAHOE_ATF_T: 24
   response: 7EA0462194040
+- expected_values:
+    TAHOE_ATF_T: 25
+  response: 7EA0462194041
+- expected_values:
+    TAHOE_ATF_T: 26
+  response: 7EA0462194042
+- expected_values:
+    TAHOE_ATF_T: 27
+  response: 7EA0462194043

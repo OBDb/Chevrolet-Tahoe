@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.220010|fc=1,f=-2020
 test_cases:
 - expected_values:
+    TAHOE_MAF: 6.05
+  response: 7E805620010025D
+- expected_values:
     TAHOE_MAF: 6.07
   response: 7E805620010025F
 - expected_values:

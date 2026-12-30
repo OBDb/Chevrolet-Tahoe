@@ -7,6 +7,9 @@ test_cases:
     TAHOE_CLU_SLIP_C3_RING: 1115
   response: 7EA056219D4116C
 - expected_values:
+    TAHOE_CLU_SLIP_C3_RING: 1117.5
+  response: 7EA056219D41176
+- expected_values:
     TAHOE_CLU_SLIP_C3_RING: 1124.5
   response: 7EA056219D41192
 - expected_values:
