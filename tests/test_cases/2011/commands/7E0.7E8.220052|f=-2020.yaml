@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     TAHOE_ETHANOL_CONTENT_FUEL: 0
   response: '7E80462005200'
+- expected_values:
+    TAHOE_ETHANOL_CONTENT_FUEL: 3.52941
+  response: '7E80462005209'

@@ -1,6 +1,9 @@
 command_id: 7E2.7EA.221991|fc=1,f=-2020
 test_cases:
 - expected_values:
+    TAHOE_TC_SLIP_VSS: 24.75
+  response: 7EA0562199100C6
+- expected_values:
     TAHOE_TC_SLIP_VSS: 27.375
   response: 7EA0562199100DB
 - expected_values:

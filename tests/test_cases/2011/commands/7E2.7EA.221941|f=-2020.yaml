@@ -10,6 +10,9 @@ test_cases:
     TAHOE_TRANS_ISS: 1141.5
   response: 7EA0562194111D6
 - expected_values:
+    TAHOE_TRANS_ISS: 1145.75
+  response: 7EA0562194111E7
+- expected_values:
     TAHOE_TRANS_ISS: 1156.25
   response: 7EA056219411211
 - expected_values:

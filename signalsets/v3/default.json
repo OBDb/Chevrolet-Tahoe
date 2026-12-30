@@ -577,7 +577,7 @@
   "signals": [
     {"id": "TAHOE_EOP_DES", "path": "Engine", "fmt": { "len": 8, "max": 1020, "mul": 4, "unit": "kilopascal" }, "name": "Engine oil pressure, desired"}
   ]},
-{ "hdr": "DA18", "pri": "14", "fcm1": true, "cmd": {"22": "1940"}, "freq": 1, "filter": { "from": 2021 }, "dbgfilter": { "years": [2023, 2024], "from": 2026 },
+{ "hdr": "DA18", "pri": "14", "fcm1": true, "cmd": {"22": "1940"}, "freq": 1, "filter": { "from": 2021 }, "dbgfilter": { "to": 2021, "years": [2023, 2024], "from": 2026 },
   "signals": [
     {"id": "TAHOE_TFT", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
